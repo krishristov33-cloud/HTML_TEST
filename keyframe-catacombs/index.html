@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<title>Keyframe Catacombs</title>
+<link rel="stylesheet" href="player.css" />
+<style>
+  html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+  #game { position: fixed; inset: 0; }
+  #status { position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); color: #cdd6e4; font: 14px system-ui, sans-serif; }
+</style>
+</head>
+<body>
+  <div id="game" role="application" aria-label="Keyframe Catacombs"></div>
+  <div id="status">Loading…</div>
+  <script>
+    // Cache every file after the first load (Cache Storage) so reloads are instant and work offline.
+    if ('serviceWorker' in navigator) window.addEventListener('load', () => navigator.serviceWorker.register('sw.js').catch(() => {}));
+  </script>
+  <script src="config.js"></script>
+  <script src="data.js"></script>
+  <script src="player.js"></script>
+</body>
+</html>

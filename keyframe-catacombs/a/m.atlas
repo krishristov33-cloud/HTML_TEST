@@ -1,0 +1,12 @@
+BoneRibbon.png
+size:512,512
+filter:Linear,Linear
+pma:true
+SHADOW
+bounds:2,2,152,145
+BONE
+bounds:156,2,149,141
+RIBBON_GLOW
+bounds:307,2,147,137
+RIBBON
+bounds:2,149,134,122

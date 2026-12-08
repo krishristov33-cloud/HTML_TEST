@@ -1,0 +1,16 @@
+Scatter.png
+size:512,512
+filter:Linear,Linear
+pma:true
+SHADOW
+bounds:2,2,181,163
+BOOK
+bounds:185,2,177,133
+PAGES_LEFT
+bounds:364,2,81,116
+GREEN_ARROW
+bounds:2,167,102,89
+ARROW_GLOW
+bounds:106,167,108,85
+SCATTER_TEXT
+bounds:216,167,164,55
